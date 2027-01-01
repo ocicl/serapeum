@@ -4,7 +4,7 @@ Utilities beyond Alexandria
 
 |---------+------------------------------------------------|
 | source  | git:https://github.com/ruricolist/serapeum.git |
-| commit  | ffd316d                                        |
+| commit  | c860f11                                        |
 | systems | serapeum                                       |
 |---------+------------------------------------------------|
  
